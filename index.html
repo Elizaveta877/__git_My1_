@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="/vite.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vite App</title>
+</head>
+
+<body class="body">
+
+  <div class="page-container">
+
+    <header class="header">
+      <a class="logo" href="">Site logo</a>
+
+      <button class="switch-button" id="switch-button">
+        <span
+          class="w-12 h-12 relative rounded-full transition duration-500 transform bg-yellow-500 -translate-x-2 p-1 text-white"
+          id="switch-toggle">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 3v1m0 16v1m9-9h-1M4 12h3m15.364 6.364L20.707 17.707M6.343 6.343l-.707-.707M6.343 17.657l-.707.707M16 12a4 4 0 01-8 0 4 4 0 018 0z"
+              stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+
+          </svg>
+        </span>
+      </button>
+
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li>
+            <a class="navbar-link" href="">Home</a>
+          </li>
+          <li>
+            <a class="navbar-link" href="">About</a>
+          </li>
+          <li>
+            <a class="navbar-link" href="">Contact</a>
+          </li>
+          <li>
+            <a class="navbar-link" href="">News</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="trigger-button">
+        <svg class="trigger-button-svg" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg">
+          <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round">
+        </svg>
+      </button>
+    </header>
+
+    <nav class="breadcrumbs">
+      <a class="breadcrumbs-link" href="">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M2.25 12l8.955-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125h4.125V14.25c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v6.75h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"
+            stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+
+      <span class="breadcrumb-separation">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg">
+          <path d="M8.25 4.5l7.5 7.5-7.5 7.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </span>
+      <a class="breadcrumbs-link" href="">Articles</a>
+
+      <span class="breadcrumb-separation">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg">
+          <path d="M8.25 4.5l7.5 7.5-7.5 7.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </span>
+      <a class="breadcrumbs-link" href="">All</a>
+    </nav>
+
+
+    <main>
+      <section class="hero">
+
+        <article class="hero-article md:w-2/3">
+          <a class="hero-link group" href="">
+            <h2 class="hero-title">
+              Lorem ipsum dolor sit amet consectetur</h2>
+            <img class="hero-image" src="/5307507417036224266.jpg" alt="hero-image">
+            <div class="hero-overlay-primary"></div>
+          </a>
+        </article>
+
+
+        <article class="hero-article md:w-1/3">
+          <a class="hero-link group" href="">
+            <h2 class="hero-title">
+              Accusantium at maiores</h2>
+            <img class="hero-image" src="/5307507417036224217.jpg" alt="hero-image">
+            <div class="hero-overlay-secondary"></div>
+          </a>
+        </article>
+      </section>
+
+      <div class="main-container">
+        <section class="articles-container">
+          <h1 class="articles-title">Articles list</h1>
+          <div>
+
+            <article class="article">
+              <a class="article-link group" href="">
+                <div class="article-caption">
+                  <h2 class="article-title">Lorem ipsum dolor sit amet consectetur adipisicing.</h2>
+                  <p class="article-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+                    illum blanditiis tenetur delectus.</p>
+                  <div class="article-image-container">
+                    <img class="article-image" src="/image1.jpg" alt="article-image">
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="article">
+              <a class="article-link group" href="">
+                <div class="article-caption">
+                  <h2 class="article-title">Lorem ipsum dolor sit amet consectetur adipisicing.</h2>
+                  <p class="article-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+                    illum blanditiis tenetur delectus.</p>
+                  <div class="article-image-container">
+                    <img class="article-image" src="/image2.jpg" alt="article-image">
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="article">
+              <a class="article-link group" href="">
+                <div class="article-caption">
+                  <h2 class="article-title">Lorem ipsum dolor sit amet consectetur adipisicing.</h2>
+                  <p class="article-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+                    illum blanditiis tenetur delectus.</p>
+                  <div class="article-image-container">
+                    <img class="article-image" src="/image3.jpg" alt="article-image">
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="article">
+              <a class="article-link group" href="">
+                <div class="article-caption">
+                  <h2 class="article-title">Lorem ipsum dolor sit amet consectetur adipisicing.</h2>
+                  <p class="article-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+                    illum blanditiis tenetur delectus.</p>
+                  <div class="article-image-container">
+                    <img class="article-image" src="/image4.jpg" alt="article-image">
+                  </div>
+                </div>
+              </a>
+            </article>
+          </div>
+
+          <div class="pagination-container">
+            <ul class="pagination-list">
+              <li><a class="pagination-link" href="">First</a></li>
+              <li><a class="pagination-link" href="">1</a></li>
+              <li><a class="pagination-link" href="">2</a></li>
+              <li><a class="pagination-link" href="">3</a></li>
+              <li><a class="pagination-link" href="">...</a></li>
+              <li><a class="pagination-link" href="">10</a></li>
+              <li><a class="pagination-link rounded-r-md" href="">Last</a></li>
+            </ul>
+          </div>
+
+        </section>
+      </div>
+
+    </main>
+
+  </div>
+
+
+
+
+
+
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

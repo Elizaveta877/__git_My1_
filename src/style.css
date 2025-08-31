@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+@import './tailwind.config.css';
+
+
+.body {
+  @apply bg-white font-main dark:bg-gray-900;
+}
+
+
+.page-container {
+  @apply container mx-auto px-4;
+}
+
+.header {
+  @apply flex justify-between items-center gap-8 mb-10 border-b dark:border-gray-700;
+}
+
+.logo {
+  @apply block py-8 text-2xl font-bold uppercase text-red-500;
+}
+
+.switch-button {
+  @apply w-20 h-10 flex items-center rounded-full bg-white shadow-md transition duration-300 focus:outline-none;
+}
+
+.navbar {
+  @apply hidden md:block;
+}
+
+.navbar-list {
+  @apply flex gap-6 items-center text-gray-700;
+}
+
+.navbar-link {
+  @apply block px-2 py-1 relative uppercase transition duration-300 hover:text-red-800 dark:text-gray-300 dark:hover:text-white;
+}
+
+.navbar-link::after {
+  @apply content-[''] absolute bottom-0 left-1/2 h-0.5 w-0 bg-transparent transition-all duration-300 ease-in-out;
+}
+
+.navbar-link:hover::after {
+  @apply w-[calc(100%+8px)] left-[-4px] bg-indigo-700;
+}
+
+.dark .navbar-link:hover::after {
+  @apply bg-white
+}
+
+
+.trigger-button {
+  @apply md:hidden;
+}
+
+.trigger-button-svg {
+  @apply w-8 h-8 text-gray-700 dark:text-gray-300;
+}
+
+.breadcrumbs {
+  @apply flex items-center mb-8;
+}
+
+.breadcrumbs-link {
+  @apply text-gray-500 transition duration-300 hover:text-gray-900 dark:hover:text-gray-100;
+}
+
+.breadcrumb-separation {
+  @apply text-gray-300 dark:text-gray-700;
+}
+
+.hero {
+  @apply flex flex-col md:flex-row gap-4 mb-10;
+}
+
+.hero-article {
+  @apply h-64 md:h-80 lg:h-96 relative rounded-lg overflow-hidden;
+}
+
+.hero-link {
+  @apply absolute top-0 right-0 bottom-0 left-0;
+}
+
+.hero-title {
+  @apply absolute bottom-0 left-0 z-10 p-4 text-2xl font-medium tracking-wider uppercase text-white transition-all duration-300 group-hover:bottom-10;
+}
+
+.hero-image {
+  @apply absolute left-0 top-0 w-full h-full object-cover transition duration-300 group-hover:scale-110;
+}
+
+.hero-overlay-primary {
+  @apply absolute left-0 top-0 w-full h-full bg-gradient-to-tr from-indigo-600 via-transparent to-green-500 transition duration-300 group-hover:bg-black/70 group-hover:via-black/50;
+}
+
+.hero-overlay-secondary {
+ @apply absolute left-0 top-0 w-full h-full bg-gradient-to-tr  from-green-500 via-transparent  to-indigo-600 transition duration-300 group-hover:bg-black/70 group-hover:via-black/50;
+}
+
+.articles-container {
+  @apply lg:grow lg:basis-0;
+}
+
+.articles-title {
+  @apply text-3xl font-bold uppercase text-indigo-800 dark:text-indigo-300 mb-12;
+}
+
+.article {
+  @apply mb-8;
+}
+
+.article-link {
+  @apply flex gap-4 rounded-lg shadow-md shadow-gray-300/50 dark:shadow-gray-900/30 transition duration-300 hover:shadow-xl dark:hover:shadow-black/40;
+}
+
+.article-caption {
+  @apply p-4;
+}
+
+.article-title {
+  @apply text-2xl font-medium text-gray-700 dark:text-gray-300 -mt-2 mb-4 transition duration-300 group-hover:text-indigo-800 dark:group-hover:text-indigo-200 group-hover:-translate-y-2;
+}
+
+.article-description {
+  @apply text-gray-500 dark:text-gray-400 transition duration-300 group-hover:text-gray-700 dark:group-hover:text-gray-300; 
+}
+
+.article-image-container {
+  @apply w-44 h-44 flex flex-shrink-0 order-first rounded-l-lg overflow-hidden;
+}
+
+.article-image {
+  @apply block w-full h-44 object-cover opacity-70 transition duration-300 group-hover:scale-115 group-hover:opacity-100;
+} 
+
+.pagination-container {
+  @apply mt-14 mb-10;
+}
+
+.pagination-list{
+@apply flex justify-center;
+}
+
+.pagination-link {
+  @apply block py-1 px-3 border border-gray-300 text-gray-500 transition duration-300 hover:bg-indigo-700 hover:border-indigo-700 hover:text-white dark:hover:bg-indigo-700 dark:hover:border-indigo-700 dark:hover:text-white;
+}
